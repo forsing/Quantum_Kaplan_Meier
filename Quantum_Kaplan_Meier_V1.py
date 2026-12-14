@@ -61,9 +61,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -3285,17 +3285,17 @@ Qiskit Survival Interference | Convex Hull MAP
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.55403921
 TEST       | NLL 16.55505192
-NEXT       | 05 06 08 14 17 22 32
+NEXT       | 05 x 08 y 17 z 32
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.55477525
 TEST       | NLL 16.56003208
-NEXT       | 03 06 08 15 16 22 34
+NEXT       | 03 x 08 y 16 z 34
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.55743601
 TEST       | NLL 16.55936587
-NEXT       | 03 09 18 20 23 31 34
+NEXT       | 03 x 18 y 23 z 34
 
 ====================================================================
 """
